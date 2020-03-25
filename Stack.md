@@ -1,0 +1,1 @@
+![Stack](https://github.com/CliffCrerar/the-game-is-trivia/blob/master/app/public/img/stack.jpeg)
